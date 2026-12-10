@@ -1,3 +1,5 @@
+<!-- readme-language: pt-BR -->
+
 # VitaCard Landing Page
 
 [![licence mit](https://img.shields.io/badge/licence-MIT-blue.svg)](https://github.com/louresb/VitaCardLandingPage/blob/main/LICENSE)
